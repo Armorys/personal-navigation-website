@@ -1,12 +1,12 @@
 # 🤖 3D 机器人个人导航站 · 搭建教程
 
-> ## 🌐 我的个人网站：[https://l.lrbilool.kdns.fr/](https://l.lrbilool.kdns.fr/)
+> ## 🌐 我的个人网站：[https://r.lrbilool.com/](https://r.lrbilool.com/)
 >
 > **这篇教程搭的就是上面这个网站** —— 左边一只会动的 3D 机器人，右边一块毛玻璃金色面板，把项目、社区和联系方式全收在一页里。先打开成品看效果，喜欢再往下搭。
 
-![在线演示](https://img.shields.io/badge/在线演示-l.lrbilool.kdns.fr-e8c268?style=for-the-badge)
+![在线演示](https://img.shields.io/badge/在线演示-r.lrbilool.com-e8c268?style=for-the-badge)
 
-[![进入我的个人网站](https://img.shields.io/badge/👉_点击进入-我的个人网站-e8c268?style=for-the-badge)](https://l.lrbilool.kdns.fr/)
+[![进入我的个人网站](https://img.shields.io/badge/👉_点击进入-我的个人网站-e8c268?style=for-the-badge)](https://r.lrbilool.com/)
 
 ## ✨ 特点
 
@@ -161,11 +161,11 @@ wrangler deploy
 - 🧠 [Awesome Telegram Bots AI](https://github.com/Armorys/awesome-telegram-bots-ai) —— AI 机器人专题清单
 - 📍 [WLOC · iOS 虚拟定位](https://github.com/Armorys/wloc-ios-virtual-location) —— iOS 虚拟定位模块与教程
 
-更多入口都汇总在我的个人网站里：[https://l.lrbilool.kdns.fr/](https://l.lrbilool.kdns.fr/)
+更多入口都汇总在我的个人网站里：[https://r.lrbilool.com/](https://r.lrbilool.com/)
 
 ## ⭐ 九、成品与作者
 
-> 🌐 **个人网站：[https://l.lrbilool.kdns.fr/](https://l.lrbilool.kdns.fr/)** —— 本教程的成品，机器人和全部链接都在里面，欢迎来逛。
+> 🌐 **个人网站：[https://r.lrbilool.com/](https://r.lrbilool.com/)** —— 本教程的成品，机器人和全部链接都在里面，欢迎来逛。
 >
 > 👨‍💻 作者 GitHub：[https://github.com/Armorys](https://github.com/Armorys)
 >
@@ -175,4 +175,4 @@ wrangler deploy
 
 ## English Summary
 
-How to build a personal navigation website (link-in-bio page) with a live 3D robot: a single-page Three.js / WebGL site with four switchable character animations and a frosted-glass link panel, embedded into one Cloudflare Worker script (base64) and served on a custom domain — free tier, no backend, no database. A lightweight alternative to Linktree-style pages and a fun portfolio / personal homepage template idea. **Live demo (my personal website): [https://l.lrbilool.kdns.fr/](https://l.lrbilool.kdns.fr/)**
+How to build a personal navigation website (link-in-bio page) with a live 3D robot: a single-page Three.js / WebGL site with four switchable character animations and a frosted-glass link panel, embedded into one Cloudflare Worker script (base64) and served on a custom domain — free tier, no backend, no database. A lightweight alternative to Linktree-style pages and a fun portfolio / personal homepage template idea. **Live demo (my personal website): [https://r.lrbilool.com/](https://r.lrbilool.com/)**
